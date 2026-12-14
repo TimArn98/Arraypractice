@@ -58,3 +58,17 @@ for (let i = 0; i < randomNumberCount.length; i++) {
 function getRandomNumber() {
   return Math.floor(Math.random() * 11); // Output: 0 to 10
 }
+
+// Objects
+
+let personDetails = {
+  firstName: "John",
+  lastName: "Doe",
+  idNumber: 123456789,
+  phoneNumber: 1234567890,
+  isAlive: true,
+  itemsOnDesk: ["glass of water", "phone", "kindle"]
+}
+console.log(personDetails.firstName);
+personDetails.itemsOnDesk.push("pack of gum");
+console.log(personDetails.itemsOnDesk);
