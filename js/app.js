@@ -32,7 +32,7 @@ favoriteColors.forEach(color => {
 })
 
 console.log("all colors traditional loop");
-for (let color in favoriteColors) {
+for (let color of favoriteColors) {
   console.log(color)
 }
 
