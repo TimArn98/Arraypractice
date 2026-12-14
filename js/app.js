@@ -19,9 +19,25 @@ console.log(favoriteNumbers.length);
 // note: last index number is .length -1
 
 // reading all items in the array
+// more control
+console.log("all colors for loop");
 for (let i = 0; i < favoriteColors.length; i++) {
   console.log(favoriteColors[i]);
 }
-for (let j = 0; j < favoriteNumbers.length; j++) {
-  console.log(favoriteNumbers[j]);
+
+// less control
+console.log("all colors foreach loop");
+favoriteColors.forEach(color => {
+  console.log(color)
+})
+
+console.log("all colors traditional loop");
+for (let color in favoriteColors) {
+  console.log(color)
+}
+
+// every other color
+console.log("every other color for loop");
+for (let i = 0; i < favoriteColors.length; i+= 2) {
+  console.log(favoriteColors[i]);
 }
