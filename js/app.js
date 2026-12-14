@@ -66,6 +66,7 @@ let personDetails = {
   lastName: "Doe",
   idNumber: 123456789,
   phoneNumber: 1234567890,
+  email: "John.Doe@outlook.com",
   isAlive: true,
   itemsOnDesk: ["glass of water", "phone", "kindle"]
 }
