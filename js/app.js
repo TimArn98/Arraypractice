@@ -73,3 +73,20 @@ let personDetails = {
 console.log(personDetails.firstName);
 personDetails.itemsOnDesk.push("pack of gum");
 console.log(personDetails.itemsOnDesk);
+
+// API
+// method 1
+async function getCatFact(){
+  let response = await fetch("https://catfact.ninja/fact");
+  let data = await response.json();
+  console.log(data.fact);
+  console.log(data.length);
+}
+getCatFact();
+// method 2
+await fetch("https://catfact.ninja/fact/")
+.then(res => res.json())
+.then(data => console.log(data.fact));
+
+// post request
+
